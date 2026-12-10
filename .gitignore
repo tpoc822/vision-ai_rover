@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+videos/
+dataset_images/
+*.mp4
+*.h264
+.env
